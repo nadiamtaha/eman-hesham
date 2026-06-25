@@ -1,0 +1,17 @@
+{
+  "name": "إيمان هشام سامي | عروسة الجنة",
+  "short_name": "دعاء لإيمان",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fbf7ee",
+  "theme_color": "#2f5534",
+  "description": "صدقة جارية ودعاء وتسبيح لإيمان هشام سامي",
+  "icons": [
+    {
+      "src": "assets/eman-hero.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2f5534" />
+  <title>إيمان هشام سامي | عروسة وشهيدة في الجنة</title>
+  <meta name="description" content="صدقة جارية ودعاء وتسبيح لإيمان هشام سامي" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">
+      <div class="heart">♥</div>
+      <div><strong>إيمان هشام سامي</strong><span>صدقة جارية ودعاء</span></div>
+    </div>
+    <div class="links">
+      <a href="#home">الرئيسية</a>
+      <a href="#tasbeeh">تسبيح</a>
+      <a href="#duaa">أدعية</a>
+      <a href="#quran">ختمة قرآن</a>
+      <a href="#about">عروسة الجنة</a>
+    </div>
+    <button id="navShareBtn" class="share-btn">شارك الأجر</button>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="hero-text">
+      <p class="pretitle">صدقة جارية ودعاء لروح</p>
+      <h1>إيمان هشام سامي</h1>
+      <p class="subtitle">اللهم اغفر لها وارحمها واجعل قبرها روضة من رياض الجنة</p>
+      <div class="hero-line">♥</div>
+      <div class="hero-actions">
+        <button id="heroShareBtn" class="share-btn">شارك الأجر</button>
+        <button id="heroCopyBtn" class="copy-btn">نسخ الرابط</button>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="assets/eman-hero.jpg" alt="إيمان هشام سامي" />
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="ayah-card">
+      <p class="said">قال الله تعالى</p>
+      <p class="ayah">
+        كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ۗ وَإِنَّمَا تُوَفَّوْنَ أُجُورَكُمْ يَوْمَ الْقِيَامَةِ
+        فَمَن زُحْزِحَ عَنِ النَّارِ وَأُدْخِلَ الْجَنَّةَ فَقَدْ فَازَ ۗ وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ
+      </p>
+      <small>سورة آل عمران - آية 185</small>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <h2>عروسة وشهيدة في الجنة</h2>
+        <p>اللهم اجعلها عروسة في الجنة، واجمعنا بها في الفردوس الأعلى، اللهم تقبلها شهيدة عندك، واجعل دعوتنا لها في ميزان حسناتها.</p>
+      </div>
+      <div class="about-icons">
+        <div>🌿<span>في الجنة</span></div>
+        <div>🕊️<span>شهيدة</span></div>
+        <div>🤍<span>عروسة</span></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><span>👥</span><strong id="visitors">1</strong><small>زاروا الموقع</small></div>
+      <div><span>🔗</span><strong id="shares">0</strong><small>مشاركة للأجر</small></div>
+      <div><span>📖</span><strong id="khatmaCount">0</strong><small>جزء قرآن</small></div>
+      <div><span>🤲</span><strong id="duaaCount">0</strong><small>دعاء</small></div>
+      <div><span>📿</span><strong id="totalTasbeeh">0</strong><small>تسبيحة منك</small></div>
+    </section>
+
+    <section class="share-strip">
+      <p>انسخي الرابط وشاركيه مع من تحبين، الدال على الخير كفاعله.</p>
+      <button id="copyBtn" class="copy-btn">نسخ الرابط</button>
+      <button id="whatsappBtn" class="share-btn">شارك عبر واتساب</button>
+    </section>
+
+    <section class="cards">
+      <article onclick="document.getElementById('tasbeeh').scrollIntoView({behavior:'smooth'})"><div>📿</div><h3>تسبيح</h3><p>سبّح واذكر الله واهدِ الأجر لها</p><button>ابدأ التسبيح</button></article>
+      <article onclick="document.getElementById('duaa').scrollIntoView({behavior:'smooth'})"><div>🤲</div><h3>أدعية</h3><p>أدعية مكتوبة لروحها</p><button>عرض الأدعية</button></article>
+      <article onclick="document.getElementById('quran').scrollIntoView({behavior:'smooth'})"><div>📖</div><h3>ختمة قرآن</h3><p>اقرأ جزءًا واهدِ الثواب لها</p><button>ابدأ الختمة</button></article>
+      <article onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})"><div>🤍</div><h3>عروسة الجنة</h3><p>دعوة أن تكون في الفردوس الأعلى</p><button>اعرف المزيد</button></article>
+    </section>
+
+    <section class="panel" id="tasbeeh">
+      <h2>تسبيح ودعاء لإيمان</h2>
+      <div class="zikr-grid">
+        <button class="zikr-card" data-zikr="سبحان الله"><span>📿</span><strong>سبحان الله</strong><b>0</b><em>+1</em></button>
+        <button class="zikr-card" data-zikr="الحمد لله"><span>🤍</span><strong>الحمد لله</strong><b>0</b><em>+1</em></button>
+        <button class="zikr-card" data-zikr="الله أكبر"><span>🕋</span><strong>الله أكبر</strong><b>0</b><em>+1</em></button>
+        <button class="zikr-card" data-zikr="لا إله إلا الله"><span>☝️</span><strong>لا إله إلا الله</strong><b>0</b><em>+1</em></button>
+        <button class="zikr-card" data-zikr="استغفر الله"><span>🤲</span><strong>استغفر الله</strong><b>0</b><em>+1</em></button>
+        <button class="zikr-card" data-zikr="اللهم صلِّ وسلم على سيدنا محمد"><span>🕌</span><strong>اللهم صلِّ على محمد</strong><b>0</b><em>+1</em></button>
+      </div>
+      <div class="round-card">
+        <div class="circle"><strong id="roundPercent">0%</strong><span>من 100</span></div>
+        <div>
+          <h3>تممت <span id="roundCount">0</span> من 100 تسبيحة</h3>
+          <p>كل 100 تسبيحة صدقة جارية لروح إيمان هشام سامي.</p>
+          <button id="completeHundredBtn" class="share-btn">تممت 100 تسبيحة 🤍</button>
+          <button class="copy-btn" id="resetTasbeehBtn">تصفير عداد التسبيح</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="split">
+      <article class="duaa-card" id="duaa">
+        <h2>دعاء لها</h2>
+        <p>اللهم اغفر لإيمان هشام سامي وارحمها، وعافها واعف عنها، وأكرم نزلها، ووسع مدخلها، واغسلها بالماء والثلج والبرد، ونقّها من الذنوب والخطايا كما يُنقّى الثوب الأبيض من الدنس.</p>
+        <p>اللهم اجعل قبرها روضة من رياض الجنة، ولا تجعله حفرة من حفر النار، واجعلها من الضاحكين المستبشرين في جنتك.</p>
+        <button id="copyDuaaBtn" class="share-btn">نسخ الدعاء</button>
+      </article>
+      <article class="duaa-card reward">
+        <h2>أجر بلا انقطاع</h2>
+        <p>كل تسبيحة، كل دعاء، كل آية قرآن تصلها وتكون نورًا لها في قبرها بإذن الله.</p>
+        <button id="mainShareBtn" class="share-btn">اللهم اجعل هذا العمل صدقة جارية لنا ولها</button>
+      </article>
+    </section>
+
+    <section class="panel" id="quran">
+      <h2>ختمة قرآن لروح إيمان</h2>
+      <p class="center">اختاري الجزء الذي قرأتيه بنية الرحمة والمغفرة لها.</p>
+      <div class="quran-controls">
+        <select id="juzSelect"><option value="">اختاري الجزء</option></select>
+        <button id="markJuzBtn" class="share-btn">تمت قراءة الجزء</button>
+      </div>
+      <div class="juz-list" id="juzList"></div>
+    </section>
+
+    <section class="panel">
+      <h2>أدعية مختارة</h2>
+      <div class="duaa-buttons">
+        <button data-dua="اللهم اجعلها عروسة في الجنة، واجمعنا بها في الفردوس الأعلى.">اللهم اجعلها عروسة في الجنة</button>
+        <button data-dua="اللهم تقبلها شهيدة عندك، واجعل مرضها شفيعًا لها.">اللهم تقبلها شهيدة عندك</button>
+        <button data-dua="اللهم نوّر قبرها وآنس وحشتها ووسع مدخلها.">اللهم نوّر قبرها</button>
+        <button data-dua="اللهم ثبّتها عند السؤال واجعل قبرها روضة من رياض الجنة.">اللهم ثبّتها عند السؤال</button>
+        <button data-dua="اللهم ارفع درجتها في عليين واجعلها من أهل الفردوس الأعلى.">اللهم ارفع درجتها</button>
+        <button data-dua="اللهم ارحم ضحكتها وطيبة قلبها واجعلها في نعيم لا ينقطع.">اللهم ارحم ضحكتها</button>
+      </div>
+    </section>
+
+    <p class="closing">اللهم إن كانت محسنة فزد من حسناتها، وإن كانت مسيئة فتجاوز عن سيئاتها، اللهم اجعل قبرها روضة من رياض الجنة، ولا تجعله حفرة من حفر النار.</p>
+  </main>
+
+  <footer class="footer">
+    <span>صدقة جارية ودعاء لروح إيمان هشام سامي</span>
+    <strong>♥</strong>
+    <span>اللهم اجعلها من أهل الفردوس الأعلى</span>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <div class="modal" id="modal"><div class="modal-box"><h3>جزاكِ الله خيرًا 🤍</h3><p>تمت 100 تسبيحة. جعلها الله في ميزان حسناتها، ورفع بها درجتها في المهديين.</p><button id="closeModal" class="share-btn">آمين</button></div></div>
+  <script src="app.js"></script>
+</body>
+</html>
